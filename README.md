@@ -9,9 +9,3 @@
 - Building small AI projects to understand real-world applications
 - Learning how to design and document ML/AI systems
 - Developing clean, readable code and strong technical explanations
-
----
-
-## 📂 Featured repositories
-- **AI-learning-lab** – experiments, notes, and mini-projects
-- **Applied-AI-projects** – practical AI tools (in progress)
